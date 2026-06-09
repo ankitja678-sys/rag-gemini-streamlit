@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
+vectorstore/faiss_index/
+data/*
+!data/.gitkeep
+*.log
+.DS_Store
