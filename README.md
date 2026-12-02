@@ -38,6 +38,5 @@ A production-grade Retrieval-Augmented Generation (RAG) pipeline built using Pyt
    ```bash
    streamlit run app.py
    ```
-
 ## 📊 System Architecture
-User Uploads PDF ➡️ Text Parsing & Chunking ➡️ Vector Embedding Generation ➡️ Local Index Querying ➡️ LLM Response Generation ➡️ Streamlit Chat Interface
+User Uploads PDF ➡️ Text Parsing & Chunking ➡️ Vector Embedding Generation ➡️ Local Index Querying ➡️ LLM Response Generation 
